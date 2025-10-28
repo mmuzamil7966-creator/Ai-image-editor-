@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Gemini AI Photo Editor",
+  "description": "An AI-powered mobile application that allows users to upload a photo and edit it using simple text prompts, powered by the Gemini API.",
+  "requestFramePermissions": []
+}
